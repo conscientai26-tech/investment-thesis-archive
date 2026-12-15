@@ -71,6 +71,8 @@ These are documented **hypotheses**, not claims that the future has already vali
 
 ## 3. Investment decisions and case studies
 
+> **Official virtual portfolio exits (December 15, 2026):** [Ambiq, UiPath and Pegasystems — full exits and investment rationale](./Portfolio%20Rebalance%20-%20Official%20Full%20Virtual%20Exits%20AMBQ%20PATH%20PEGA%20-%202026-12-15.md). All three nominal allocations reduced to zero, releasing $5,180 of model capital under the From Quantity to Quality strategy. The entry preserves the original technology theses, revised value-capture judgment, and dated research links. No broker execution or realised P&L is claimed.
+
 - [AppLovin (APP): completed $10,000 virtual purchase and investment thesis, November 2, 2026](AppLovin%20%28APP%29%20%E2%80%94%20Confirmed%20USD%2010%2C000%20Virtual%20Purchase%20and%20Investment%20Thesis%20%E2%80%94%202026-11-02.md). Dated execution decision, $228.50 October 30 valuation reference, 2030 return sensitivities, institutional selling and position sizing versus existing portfolio holdings.
 - [Ambiq, Alphabet and Netflix — executed $4,000 virtual additions (23 Oct 2026)](Ambiq%20%28AMBQ%29%2C%20Alphabet%20%28GOOGL%29%20and%20Netflix%20%28NFLX%29%20%E2%80%94%20Executed%20Additions%20%E2%80%94%202026-10-23.md). Dated first-person record of the completed $1,500 AMBQ, $1,000 GOOGL and $1,500 NFLX purchases, the decline in share prices, and the original Notion investment axiom that a decline alone is not a buy signal.
 Both successful and unsuccessful decisions belong in the record; buying, holding, selling, and passing are separate judgments.
